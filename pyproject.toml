@@ -1,9 +1,9 @@
 [project]
 name = "assignment_tracker"
 authors = [
-    { name = "sinan cheelath", email = "sinancheelath876@gmail.com"}
+    { name = "Mohammed Sinan", email = "sinancheelath876@gmail.com"}
 ]
-description = "track student assignments"
+description = "to track to student assignment "
 requires-python = ">=3.10"
 readme = "README.md"
 dynamic = ["version"]

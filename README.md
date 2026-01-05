@@ -1,6 +1,6 @@
-### Assignment Tracker
+### Track student assignment
 
-track student assignments
+to track to student assignment 
 
 ### Installation
 

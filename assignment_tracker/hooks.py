@@ -1,7 +1,7 @@
 app_name = "assignment_tracker"
-app_title = "Assignment Tracker"
-app_publisher = "sinan cheelath"
-app_description = "track student assignments"
+app_title = "Track student assignment"
+app_publisher = "Mohammed Sinan"
+app_description = "to track to student assignment "
 app_email = "sinancheelath876@gmail.com"
 app_license = "mit"
 
@@ -15,7 +15,7 @@ app_license = "mit"
 # 	{
 # 		"name": "assignment_tracker",
 # 		"logo": "/assets/assignment_tracker/logo.png",
-# 		"title": "Assignment Tracker",
+# 		"title": "Track student assignment",
 # 		"route": "/assignment_tracker",
 # 		"has_permission": "assignment_tracker.api.permission.has_app_permission"
 # 	}
